@@ -1,0 +1,6 @@
+<resources>
+    <!-- Tema utama app -->
+    <style name="Theme.MyLuma" parent="Theme.MyLuma">
+        <!-- Kamu bisa tambah warna custom kalau perlu -->
+    </style>
+</resources>

@@ -1,0 +1,10 @@
+<resources>
+    <!-- Pastel soft palette -->
+    <color name="pastel_pink">#FFD6E8</color>
+    <color name="pastel_blue">#D6ECFF</color>
+    <color name="pastel_mint">#D9FFE7</color>
+
+    <color name="pastel_pink_dark">#E6C0D2</color>
+    <color name="pastel_blue_dark">#BBD4E6</color>
+    <color name="pastel_mint_dark">#BEE6CE</color>
+</resources>
